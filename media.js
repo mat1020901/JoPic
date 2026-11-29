@@ -352,8 +352,8 @@ const mediaSeries = {
     './images/xl/xl-30.jpg',
     './images/xl/xl-31.jpg',
     './images/xl/xl-32.jpg',
-    './images/xt/xl-33.jpg',
-    './images/xt/xl-34.jpg',
+    './images/xl/xl-33.jpg',
+    './images/xl/xl-34.jpg',
   ],
   ms: [
     './images/ms/ms-1.JPEG',
