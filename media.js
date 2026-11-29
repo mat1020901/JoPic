@@ -431,6 +431,7 @@ const mediaSeries = {
     './images/wk/wk-8.jpg',
     './images/wk/wk-9.jpg',
     './images/wk/wk-10.jpg',
+    './images/wk/wk-11.jpg',
   ],
   kq: [
     './images/kq/kq-1.JPEG',
