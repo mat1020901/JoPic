@@ -974,6 +974,8 @@ const mediaSeries = {
     './images/wincy/Wincy-77.jpg',
     './images/wincy/Wincy-78.jpg',
     './images/wincy/Wincy-79.jpg',
+    './images/wincy/Wincy-80.jpg',
+    './images/wincy/Wincy-81.jpg',
   ],
   evi: [
     './images/evi/evi-1.JPEG',
