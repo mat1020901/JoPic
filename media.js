@@ -1107,7 +1107,7 @@ const mediaSeries = {
     './images/sn/sn-14.jpg',
   ],
   preg:[
-    /*//diane_zu
+    //diane_zu
     './images/preg/diane_zu_not-1.JPG',
     './images/preg/diane_zu_not-2.JPG',
     './images/preg/diane_zu_not-3.JPG',
@@ -1135,7 +1135,7 @@ const mediaSeries = {
     './images/preg/diane_zu-13.JPG',
     './images/preg/diane_zu-14.JPG',
     './images/preg/diane_zu-15.JPG',
-    './images/preg/diane_zu-16.JPG',*/
+    './images/preg/diane_zu-16.JPG',
 
     //GlowingGaze
     './images/preg/GlowingGaze-1.JPG',
@@ -1144,13 +1144,13 @@ const mediaSeries = {
     './images/preg/GlowingGaze-4.JPG',
     './images/preg/GlowingGaze-5.JPG',
     
-    /*//StarfishGoddess112
+    //StarfishGoddess112
     './images/preg/sg-1.JPG',
     './images/preg/sg-2.JPG',
     './images/preg/sg-3.JPG',
     './images/preg/sg-4.JPG',
     './images/preg/sg-5.JPG',
-    './images/preg/sg-6.JPG',*/
+    './images/preg/sg-6.JPG',
 
     //Nickmmilf
     './images/preg/Nickmmlf-1.JPG',
@@ -1178,7 +1178,7 @@ const mediaSeries = {
     './images/other/siti-4.JPG',
     './images/other/siti-5.JPG',
 
-    /*//bbchuntertexas
+    //bbchuntertexas
     './images/other/bbchuntertexas/bbchuntertexas-1.JPG',
     './images/other/bbchuntertexas/bbchuntertexas-2.JPG',
     './images/other/bbchuntertexas/bbchuntertexas-3.JPG',
@@ -1214,7 +1214,7 @@ const mediaSeries = {
     './images/other/bbchuntertexas/bbchuntertexas-33.JPG',
     './images/other/bbchuntertexas/bbchuntertexas-34.JPG',
     './images/other/bbchuntertexas/bbchuntertexas-35.JPG',
-    './images/other/bbchuntertexas/bbchuntertexas-36.JPG',*/
+    './images/other/bbchuntertexas/bbchuntertexas-36.JPG',
     
     //body
     //'./images/other/body-1.JPG',
@@ -1289,9 +1289,9 @@ const mediaSeries = {
     './images/other/maria-3.GIF',
     './images/other/maria-4.GIF',
 
-    /*'./images/other/shemale-1.JPG',
+    './images/other/shemale-1.JPG',
     './images/other/shemale-2.GIF',
-    './images/other/shemale-3.GIF',*/
+    './images/other/shemale-3.GIF',
     
     //BBC
     './images/other/bbcgif-1.GIF',
@@ -1598,6 +1598,6 @@ const mediaSeries = {
     './images/natthamol/natthamol-23.jpg',
     './images/natthamol/natthamol-24.jpg',
     './images/natthamol/natthamol-25.jpg',
-  ],*/
-  
+  ],
+  */
 };
