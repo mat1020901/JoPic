@@ -575,6 +575,7 @@ const mediaSeries = {
     './images/ddaytinn/ddaytinn-105.jpg',
     './images/ddaytinn/ddaytinn-106.jpg',
     './images/ddaytinn/ddaytinn-107.jpg',
+    './images/ddaytinn/ddaytinn-108.jpg',
   ],
   HER:[
     './images/HER/HER-1.jpg',
