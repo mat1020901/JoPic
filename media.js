@@ -104,7 +104,6 @@ const mediaSeries = {
     './images/ellen/ellen-4.jpg',
     './images/ellen/ellen-5.jpg',
     './images/ellen/ellen-6.jpg',
-    './images/ellen/ellen-6.jpg',
     './images/ellen/ellen-7.jpg',
     './images/ellen/ellen-8.jpg',
     './images/ellen/ellen-10.jpg',
@@ -121,7 +120,6 @@ const mediaSeries = {
     './images/ellen/ellen-21.jpg',
     './images/ellen/ellen-22.jpg',
     './images/ellen/ellen-23.jpg',
-    './images/ellen/ellen-24.jpg',
     './images/ellen/ellen-24.jpg',
     './images/ellen/ellen-25.jpg',
     './images/ellen/ellen-26.jpg',
@@ -608,7 +606,7 @@ const mediaSeries = {
     './images/girls/wq-1.jpg',
     './images/girls/xueer-1.jpg',
   ],
-  cheryl-blurry:[
+  'cheryl-blurry': [
     './images/cheryl-blurry/cheryl-blurry-1.jpg',
     './images/cheryl-blurry/cheryl-blurry-2.jpg',
     './images/cheryl-blurry/cheryl-blurry-3.jpg',
