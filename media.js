@@ -250,6 +250,9 @@ const mediaSeries = {
     './images/ellen/ellen-90.mp4',
     './images/ellen/ellen-91.mp4',
     './images/ellen/ellen-92.mp4',
+    './images/ellen/ellen-vid-1.mp4',
+    './images/ellen/ellen-vid-2.mp4',
+    './images/ellen/ellen-vid-3.mp4',
   ],
   xv: [
     './images/xv/xv-1.JPEG',
