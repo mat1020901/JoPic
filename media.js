@@ -270,11 +270,11 @@ const mediaSeries = {
     './images/xl/xl-34.jpg',
   ],
   jt: [
-    './images/jt/jt-1.JPEG',
-    './images/jt/jt-2.JPEG',
+    './images/jt/jt-1.jpg',
+    './images/jt/jt-2.jpg',
     './images/jt/jt-3.jpg',
     './images/jt/jt-4.jpg',
-    './images/jt/jt-5.JPEG',
+    './images/jt/jt-5.jpg',
     './images/jt/jt-6.jpg',
     './images/jt/jt-7.jpg',
     './images/jt/jt-8.jpg',
@@ -295,8 +295,6 @@ const mediaSeries = {
     './images/jt/jt-23.jpg',
     './images/jt/jt-24.jpg',
     './images/jt/jt-25.jpg',
-    './images/jt/jt-26.jpg',
-    './images/jt/jt-27.jpg',
   ],
   wincy: [
     './images/wincy/wincy-1.jpg',
