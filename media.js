@@ -503,6 +503,7 @@ const mediaSeries = {
     './images/jt/jt-23.jpg',
     './images/jt/jt-24.jpg',
     './images/jt/jt-25.jpg',
+    './images/jt/jt-26.jpg',
   ],
   pg: [
     './images/pg/pg-1.jpg',
