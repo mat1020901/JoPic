@@ -359,6 +359,9 @@ const mediaSeries = {
     './images/wincy/wincy-84.jpg',
     './images/wincy/wincy-85.jpg',
     './images/wincy/wincy-86.jpg',
+    './images/wincy/wincy-87.jpg',
+    './images/wincy/wincy-88.jpg',
+    './images/wincy/wincy-89.jpg',
     './images/wincy/wincy-vid-1.mp4',
   ],
   ddaytinn:[
