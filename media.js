@@ -271,6 +271,9 @@ const mediaSeries = {
     './images/xl/xl-35.jpg',
     './images/xl/xl-36.jpg',
     './images/xl/xl-37.jpg',
+    './images/xl/xl-38.jpg',
+    './images/xl/xl-39.jpg',
+    './images/xl/xl-40.jpg',
   ],
   wincy: [
     './images/wincy/wincy-1.jpg',
