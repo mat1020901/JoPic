@@ -56,6 +56,8 @@ const mediaSeries = {
     './images/cheryl/cheryl-53.jpg',
     './images/cheryl/cheryl-54.jpg',
     './images/cheryl/cheryl-55.jpg',
+    './images/cheryl/cheryl-56.jpg',
+    './images/cheryl/cheryl-57.jpg',
   ],
   ym: [
     './images/ym/ym-1.jpg',
