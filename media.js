@@ -624,6 +624,10 @@ const mediaSeries = {
     './images/cheryl-blurry/cheryl-blurry-vid-2.mp4',
     './images/cheryl-blurry/cheryl-blurry-vid-3.mp4',
   ],
+  'hentai-images':[
+    './hentai-images/widowmaker-1.jpg',
+    './hentai-images/widowmaker-gif-1.gif',
+  ],
   venus:[
     './inferior-images/venus/venus-1.jpg',
     './inferior-images/venus/venus-2.jpg',
