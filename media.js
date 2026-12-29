@@ -511,6 +511,7 @@ const mediaSeries = {
     './images/jt/jt-24.jpg',
     './images/jt/jt-25.jpg',
     './images/jt/jt-26.jpg',
+    './images/jt/jt-27.jpg',
   ],
   pg: [
     './images/pg/pg-1.jpg',
